@@ -4,7 +4,7 @@ Downloads, stars and traffic for all of my GitHub projects. Updated 2026-11-28 (
 
 | Total downloads | Last 7 days | Stars | Page views, last 14 days |
 | --- | --- | --- | --- |
-| **14.9k** | +646 | 1,807 | 0 |
+| **15k** | +686 | 1,807 | 0 |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="charts/downloads-over-time-dark.svg"><img alt="Total downloads over time per project" src="charts/downloads-over-time-light.svg" width="100%"></picture>
 
@@ -18,10 +18,10 @@ Downloads, stars and traffic for all of my GitHub projects. Updated 2026-11-28 (
 
 | Project | Latest release | Downloads | Last 7 days | Stars | Views (14 d) |
 | --- | --- | --: | --: | --: | --: |
-| [Deepr](https://github.com/yogeshpaliyal/Deepr) | v1.0.30 | 7,996 | +117 | 307 | 0 |
-| [KeyPass](https://github.com/yogeshpaliyal/KeyPass) | v1.4.42 | 4,781 | +51 | 788 | 0 |
-| [skiff](https://github.com/yogeshpaliyal/skiff) | v1.11.1 | 1,078 | +130 | 73 | 0 |
-| [Halo](https://github.com/yogeshpaliyal/Halo) | v0.1.11 | 920 | +334 | 27 | 0 |
+| [Deepr](https://github.com/yogeshpaliyal/Deepr) | v1.0.30 | 8,001 | +122 | 307 | 0 |
+| [KeyPass](https://github.com/yogeshpaliyal/KeyPass) | v1.4.42 | 4,783 | +53 | 788 | 0 |
+| [skiff](https://github.com/yogeshpaliyal/skiff) | v1.11.1 | 1,089 | +141 | 73 | 0 |
+| [Halo](https://github.com/yogeshpaliyal/Halo) | v0.1.11 | 942 | +356 | 27 | 0 |
 | [Marky](https://github.com/yogeshpaliyal/Marky) | – | 68 | +1 | 17 | 0 |
 | [GapWise](https://github.com/yogeshpaliyal/GapWise) | v0.4.0 | 56 | +7 | 1 | 0 |
 | [SendAhead](https://github.com/yogeshpaliyal/SendAhead) | v0.2.0 | 13 | +6 | 0 | 0 |
