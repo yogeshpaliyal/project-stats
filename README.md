@@ -1,10 +1,10 @@
 # Project stats
 
-Downloads, stars and traffic for all of my GitHub projects. Updated 2026-12-01 (UTC) by the `Collect stats` workflow from GitHub's APIs.
+Downloads, stars and traffic for all of my GitHub projects. Updated 2026-12-02 (UTC) by the `Collect stats` workflow from GitHub's APIs.
 
 | Total downloads | Last 7 days | Stars | Page views, last 14 days |
 | --- | --- | --- | --- |
-| **15.2k** | +615 | 1,808 | 0 |
+| **15.2k** | +562 | 1,810 | 0 |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="charts/downloads-over-time-dark.svg"><img alt="Total downloads over time per project" src="charts/downloads-over-time-light.svg" width="100%"></picture>
 
@@ -18,13 +18,13 @@ Downloads, stars and traffic for all of my GitHub projects. Updated 2026-12-01 (
 
 | Project | Latest release | Downloads | Last 7 days | Stars | Views (14 d) |
 | --- | --- | --: | --: | --: | --: |
-| [Deepr](https://github.com/yogeshpaliyal/Deepr) | v1.0.30 | 8,088 | +159 | 306 | 0 |
-| [KeyPass](https://github.com/yogeshpaliyal/KeyPass) | v1.4.42 | 4,815 | +54 | 789 | 0 |
-| [skiff](https://github.com/yogeshpaliyal/skiff) | v1.11.1 | 1,110 | +93 | 73 | 0 |
-| [Halo](https://github.com/yogeshpaliyal/Halo) | v0.1.12 | 1,011 | +302 | 28 | 0 |
+| [Deepr](https://github.com/yogeshpaliyal/Deepr) | v1.0.30 | 8,093 | +147 | 306 | 0 |
+| [KeyPass](https://github.com/yogeshpaliyal/KeyPass) | v1.4.42 | 4,819 | +46 | 790 | 0 |
+| [skiff](https://github.com/yogeshpaliyal/skiff) | v1.11.1 | 1,119 | +90 | 73 | 0 |
+| [Halo](https://github.com/yogeshpaliyal/Halo) | v0.1.13 | 1,050 | +273 | 29 | 0 |
 | [Marky](https://github.com/yogeshpaliyal/Marky) | – | 68 | +1 | 17 | 0 |
 | [GapWise](https://github.com/yogeshpaliyal/GapWise) | v0.4.0 | 56 | +4 | 1 | 0 |
-| [SendAhead](https://github.com/yogeshpaliyal/SendAhead) | v0.2.0 | 13 | +2 | 0 | 0 |
+| [SendAhead](https://github.com/yogeshpaliyal/SendAhead) | v0.2.0 | 13 | +1 | 0 | 0 |
 | [dwr-sync](https://github.com/yogeshpaliyal/dwr-sync) | – | 5 | – | 1 | 0 |
 | [Whatsapp-scheduler](https://github.com/yogeshpaliyal/Whatsapp-scheduler) | – | 4 | – | 0 | 0 |
 | [Gapwise](https://github.com/yogeshpaliyal/Gapwise) | – | 2 | – | 0 | 0 |
