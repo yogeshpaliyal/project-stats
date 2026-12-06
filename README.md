@@ -1,10 +1,10 @@
 # Project stats
 
-Downloads, stars and traffic for all of my GitHub projects. Updated 2026-12-05 (UTC) by the `Collect stats` workflow from GitHub's APIs.
+Downloads, stars and traffic for all of my GitHub projects. Updated 2026-12-06 (UTC) by the `Collect stats` workflow from GitHub's APIs.
 
 | Total downloads | Last 7 days | Stars | Page views, last 14 days |
 | --- | --- | --- | --- |
-| **15.8k** | +841 | 1,811 | 0 |
+| **15.9k** | +775 | 1,812 | 0 |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="charts/downloads-over-time-dark.svg"><img alt="Total downloads over time per project" src="charts/downloads-over-time-light.svg" width="100%"></picture>
 
@@ -18,19 +18,19 @@ Downloads, stars and traffic for all of my GitHub projects. Updated 2026-12-05 (
 
 | Project | Latest release | Downloads | Last 7 days | Stars | Views (14 d) |
 | --- | --- | --: | --: | --: | --: |
-| [Deepr](https://github.com/yogeshpaliyal/Deepr) | v1.0.31 | 8,422 | +421 | 306 | 0 |
-| [KeyPass](https://github.com/yogeshpaliyal/KeyPass) | v1.4.42 | 4,850 | +67 | 790 | 0 |
-| [Halo](https://github.com/yogeshpaliyal/Halo) | v0.1.13 | 1,203 | +261 | 29 | 0 |
-| [skiff](https://github.com/yogeshpaliyal/skiff) | v1.11.1 | 1,152 | +63 | 74 | 0 |
-| [GapWise](https://github.com/yogeshpaliyal/GapWise) | v0.4.2 | 85 | +29 | 1 | 0 |
+| [Deepr](https://github.com/yogeshpaliyal/Deepr) | v1.0.31 | 8,447 | +380 | 306 | 0 |
+| [KeyPass](https://github.com/yogeshpaliyal/KeyPass) | v1.4.42 | 4,850 | +39 | 790 | 0 |
+| [Halo](https://github.com/yogeshpaliyal/Halo) | v0.1.13 | 1,227 | +261 | 29 | 0 |
+| [skiff](https://github.com/yogeshpaliyal/skiff) | v1.11.1 | 1,153 | +53 | 74 | 0 |
+| [GapWise](https://github.com/yogeshpaliyal/GapWise) | v0.4.4 | 98 | +42 | 1 | 0 |
 | [Marky](https://github.com/yogeshpaliyal/Marky) | – | 68 | – | 17 | 0 |
-| [Hisab](https://github.com/yogeshpaliyal/Hisab) | v0.2.1 | 34 | – | 0 | 0 |
+| [Hisab](https://github.com/yogeshpaliyal/Hisab) | v0.2.1 | 38 | – | 0 | 0 |
 | [SendAhead](https://github.com/yogeshpaliyal/SendAhead) | v0.2.0 | 13 | – | 0 | 0 |
 | [dwr-sync](https://github.com/yogeshpaliyal/dwr-sync) | – | 5 | – | 1 | 0 |
 | [Whatsapp-scheduler](https://github.com/yogeshpaliyal/Whatsapp-scheduler) | – | 4 | – | 0 | 0 |
 | [Gapwise](https://github.com/yogeshpaliyal/Gapwise) | – | 2 | – | 0 | 0 |
 | [chain-reaction](https://github.com/yogeshpaliyal/chain-reaction) | v0.0.1-alpha01 | 1 | – | 3 | 0 |
-| [awesome-mobile-system-design](https://github.com/yogeshpaliyal/awesome-mobile-system-design) | – | – | – | 186 | 0 |
+| [awesome-mobile-system-design](https://github.com/yogeshpaliyal/awesome-mobile-system-design) | – | – | – | 187 | 0 |
 | [android-resources](https://github.com/yogeshpaliyal/android-resources) | – | – | – | 72 | 0 |
 | [awesome-android-tooling](https://github.com/yogeshpaliyal/awesome-android-tooling) | – | – | – | 71 | 0 |
 | [Speld](https://github.com/yogeshpaliyal/Speld) | v1.0.3 | – | – | 41 | 0 |
