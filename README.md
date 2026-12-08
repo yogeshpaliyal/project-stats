@@ -4,7 +4,7 @@ Downloads, stars and traffic for all of my GitHub projects. Updated 2026-12-08 (
 
 | Total downloads | Last 7 days | Stars | Page views, last 14 days |
 | --- | --- | --- | --- |
-| **16.1k** | +844 | 1,817 | 0 |
+| **16.1k** | +874 | 1,818 | 0 |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="charts/downloads-over-time-dark.svg"><img alt="Total downloads over time per project" src="charts/downloads-over-time-light.svg" width="100%"></picture>
 
@@ -18,13 +18,13 @@ Downloads, stars and traffic for all of my GitHub projects. Updated 2026-12-08 (
 
 | Project | Latest release | Downloads | Last 7 days | Stars | Views (14 d) |
 | --- | --- | --: | --: | --: | --: |
-| [Deepr](https://github.com/yogeshpaliyal/Deepr) | v1.0.31 | 8,506 | +418 | 307 | 0 |
-| [KeyPass](https://github.com/yogeshpaliyal/KeyPass) | v1.4.42 | 4,860 | +45 | 790 | 0 |
-| [Halo](https://github.com/yogeshpaliyal/Halo) | v0.1.13 | 1,279 | +268 | 31 | 0 |
-| [skiff](https://github.com/yogeshpaliyal/skiff) | v1.11.1 | 1,171 | +61 | 75 | 0 |
+| [Deepr](https://github.com/yogeshpaliyal/Deepr) | v1.0.31 | 8,521 | +433 | 308 | 0 |
+| [KeyPass](https://github.com/yogeshpaliyal/KeyPass) | v1.4.42 | 4,863 | +48 | 790 | 0 |
+| [Halo](https://github.com/yogeshpaliyal/Halo) | v0.1.13 | 1,288 | +277 | 31 | 0 |
+| [skiff](https://github.com/yogeshpaliyal/skiff) | v1.11.1 | 1,174 | +64 | 75 | 0 |
 | [GapWise](https://github.com/yogeshpaliyal/GapWise) | v0.4.5 | 107 | +51 | 1 | 0 |
 | [Marky](https://github.com/yogeshpaliyal/Marky) | – | 69 | +1 | 17 | 0 |
-| [Hisab](https://github.com/yogeshpaliyal/Hisab) | v0.2.1 | 55 | – | 1 | 0 |
+| [Hisab](https://github.com/yogeshpaliyal/Hisab) | v0.2.1 | 57 | – | 1 | 0 |
 | [SendAhead](https://github.com/yogeshpaliyal/SendAhead) | v0.2.0 | 13 | – | 0 | 0 |
 | [dwr-sync](https://github.com/yogeshpaliyal/dwr-sync) | – | 5 | – | 1 | 0 |
 | [Whatsapp-scheduler](https://github.com/yogeshpaliyal/Whatsapp-scheduler) | – | 4 | – | 0 | 0 |
