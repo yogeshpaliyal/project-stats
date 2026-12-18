@@ -28,8 +28,8 @@ asset_id,repo,tag,name,prerelease,max_count
 482599311,yogeshpaliyal/Deepr,v1.0.28,deepr-release-v1.0.28.apk,false,1033
 709818413,yogeshpaliyal/Deepr,v1.0.29,deepr-release-v1.0.29.apk,false,290
 278133928,yogeshpaliyal/Deepr,v1.0.3,deepr-release-v1.0.3.apk,false,15
-749736271,yogeshpaliyal/Deepr,v1.0.30,deepr-release-v1.0.30.apk,false,569
-827000094,yogeshpaliyal/Deepr,v1.0.31,deepr-release-v1.0.31.apk,false,507
+749736271,yogeshpaliyal/Deepr,v1.0.30,deepr-release-v1.0.30.apk,false,570
+827000094,yogeshpaliyal/Deepr,v1.0.31,deepr-release-v1.0.31.apk,false,510
 280843991,yogeshpaliyal/Deepr,v1.0.4,deepr-release-v1.0.4.apk,false,19
 283084394,yogeshpaliyal/Deepr,v1.0.5,deepr-release-v1.0.5.apk,false,35
 285901388,yogeshpaliyal/Deepr,v1.0.6,deepr-release-v1.0.6.apk,false,54
@@ -73,11 +73,11 @@ asset_id,repo,tag,name,prerelease,max_count
 774343899,yogeshpaliyal/GapWise,v0.3.2,gapwise-v0.3.2-mapping.txt,false,1
 774343876,yogeshpaliyal/GapWise,v0.3.2,gapwise-v0.3.2.aab,false,1
 774669543,yogeshpaliyal/GapWise,v0.4.0,gapwise-v0.4.0-app.apk,false,7
-774669540,yogeshpaliyal/GapWise,v0.4.0,gapwise-v0.4.0-fdroid.apk,false,2
+774669540,yogeshpaliyal/GapWise,v0.4.0,gapwise-v0.4.0-fdroid.apk,false,4
 774669546,yogeshpaliyal/GapWise,v0.4.0,gapwise-v0.4.0-mapping.txt,false,1
 774669547,yogeshpaliyal/GapWise,v0.4.0,gapwise-v0.4.0.aab,false,2
 827410994,yogeshpaliyal/GapWise,v0.4.1,gapwise-v0.4.1-app.apk,false,2
-827410986,yogeshpaliyal/GapWise,v0.4.1,gapwise-v0.4.1-fdroid.apk,false,3
+827410986,yogeshpaliyal/GapWise,v0.4.1,gapwise-v0.4.1-fdroid.apk,false,5
 827410990,yogeshpaliyal/GapWise,v0.4.1,gapwise-v0.4.1-mapping.txt,false,2
 827410992,yogeshpaliyal/GapWise,v0.4.1,gapwise-v0.4.1.aab,false,2
 832687181,yogeshpaliyal/GapWise,v0.4.2,gapwise-v0.4.2-app.apk,false,5
@@ -150,7 +150,7 @@ asset_id,repo,tag,name,prerelease,max_count
 810909480,yogeshpaliyal/Halo,v0.1.12,halo-v0.1.12.aab,false,3
 810909477,yogeshpaliyal/Halo,v0.1.12,halo-v0.1.12.apk,false,37
 815722995,yogeshpaliyal/Halo,v0.1.13,halo-v0.1.13.aab,false,28
-815722996,yogeshpaliyal/Halo,v0.1.13,halo-v0.1.13.apk,false,335
+815722996,yogeshpaliyal/Halo,v0.1.13,halo-v0.1.13.apk,false,338
 732064309,yogeshpaliyal/Halo,v0.1.3,halo-v0.1.3.aab,false,78
 732064303,yogeshpaliyal/Halo,v0.1.3,halo-v0.1.3.apk,false,237
 743262593,yogeshpaliyal/Halo,v0.1.4,halo-v0.1.4.aab,false,5
@@ -182,7 +182,7 @@ asset_id,repo,tag,name,prerelease,max_count
 837542218,yogeshpaliyal/Hisab,v0.2.1,hisab-v0.2.1.apk,false,13
 837587858,yogeshpaliyal/Hisab,v0.2.1,hisab-v0.2.1.ipa,false,3
 837542238,yogeshpaliyal/Hisab,v0.2.1,update.json,false,13
-481583684,yogeshpaliyal/KeyPass,latest-master,app-free-debug.apk,true,91
+481583684,yogeshpaliyal/KeyPass,latest-master,app-free-debug.apk,true,92
 193181056,yogeshpaliyal/KeyPass,v1.4.27,keypass-free-v1.4.27.apk,false,10
 193181115,yogeshpaliyal/KeyPass,v1.4.27,keypass-pro-v1.4.27.apk,false,8
 193181203,yogeshpaliyal/KeyPass,v1.4.28,keypass-free-v1.4.28.apk,false,8
@@ -220,7 +220,7 @@ asset_id,repo,tag,name,prerelease,max_count
 289062588,yogeshpaliyal/KeyPass,v1.4.41,keypass-pro-v1.4.41.aab,false,5
 289062677,yogeshpaliyal/KeyPass,v1.4.41,keypass-pro-v1.4.41.apk,false,9
 289071419,yogeshpaliyal/KeyPass,v1.4.42,keypass-free-v1.4.42.aab,false,61
-289071428,yogeshpaliyal/KeyPass,v1.4.42,keypass-free-v1.4.42.apk,false,1940
+289071428,yogeshpaliyal/KeyPass,v1.4.42,keypass-free-v1.4.42.apk,false,1979
 289071415,yogeshpaliyal/KeyPass,v1.4.42,keypass-pro-v1.4.42.aab,false,30
 289071439,yogeshpaliyal/KeyPass,v1.4.42,keypass-pro-v1.4.42.apk,false,1317
 84473556,yogeshpaliyal/Marky,latest-master,app-debug.apk,true,69
@@ -229,9 +229,9 @@ asset_id,repo,tag,name,prerelease,max_count
 771844066,yogeshpaliyal/SendAhead,latest-master,sendahead-debug.apk,true,1
 778051826,yogeshpaliyal/SendAhead,latest-master,sendahead-debug.apk,true,1
 786034282,yogeshpaliyal/SendAhead,latest-master,sendahead-debug.apk,true,4
-794638173,yogeshpaliyal/SendAhead,latest-master,sendahead-debug.apk,true,48
-770400472,yogeshpaliyal/SendAhead,v0.2.0,sendahead-v0.2.0.aab,false,1
-770400470,yogeshpaliyal/SendAhead,v0.2.0,sendahead-v0.2.0.apk,false,11
+794638173,yogeshpaliyal/SendAhead,latest-master,sendahead-debug.apk,true,52
+770400472,yogeshpaliyal/SendAhead,v0.2.0,sendahead-v0.2.0.aab,false,2
+770400470,yogeshpaliyal/SendAhead,v0.2.0,sendahead-v0.2.0.apk,false,12
 748315731,yogeshpaliyal/Whatsapp-scheduler,latest-master,wa-scheduler-debug.apk,true,3
 750100799,yogeshpaliyal/Whatsapp-scheduler,latest-master,wa-scheduler-debug.apk,true,1
 268389488,yogeshpaliyal/chain-reaction,v0.0.1-alpha01,com.yogeshpaliyal.chainreaction_1.0.0-1_amd64.deb,false,1
@@ -246,7 +246,7 @@ asset_id,repo,tag,name,prerelease,max_count
 668050745,yogeshpaliyal/skiff,v1.11.0,skiff-1.11.0.aab,false,18
 668050746,yogeshpaliyal/skiff,v1.11.0,skiff-1.11.0.apk,false,193
 698843198,yogeshpaliyal/skiff,v1.11.1,skiff-1.11.1.aab,false,38
-698843195,yogeshpaliyal/skiff,v1.11.1,skiff-1.11.1.apk,false,621
+698843195,yogeshpaliyal/skiff,v1.11.1,skiff-1.11.1.apk,false,623
 661272327,yogeshpaliyal/skiff,v1.2.0,nuvio-remote-1.2.0.apk,false,13
 661353219,yogeshpaliyal/skiff,v1.3.0,skiff-1.3.0.apk,false,8
 661382308,yogeshpaliyal/skiff,v1.3.1,skiff-1.3.1.apk,false,15
