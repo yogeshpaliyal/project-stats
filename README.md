@@ -4,7 +4,7 @@ Downloads, stars and traffic for all of my GitHub projects. Updated 2026-12-23 (
 
 | Total downloads | Last 7 days | Stars | Page views, last 14 days |
 | --- | --- | --- | --- |
-| **16.9k** | +385 | 1,830 | 0 |
+| **16.9k** | +423 | 1,831 | 0 |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="charts/downloads-over-time-dark.svg"><img alt="Total downloads over time per project" src="charts/downloads-over-time-light.svg" width="100%"></picture>
 
@@ -19,9 +19,9 @@ Downloads, stars and traffic for all of my GitHub projects. Updated 2026-12-23 (
 | Project | Latest release | Downloads | Last 7 days | Stars | Views (14 d) |
 | --- | --- | --: | --: | --: | --: |
 | [Deepr](https://github.com/yogeshpaliyal/Deepr) | v1.0.31 | 8,697 | +75 | 312 | 0 |
-| [KeyPass](https://github.com/yogeshpaliyal/KeyPass) | v1.4.42 | 5,046 | +147 | 789 | 0 |
-| [Halo](https://github.com/yogeshpaliyal/Halo) | v0.1.13 | 1,462 | +64 | 33 | 0 |
-| [skiff](https://github.com/yogeshpaliyal/skiff) | v1.11.2 | 1,311 | +52 | 80 | 0 |
+| [KeyPass](https://github.com/yogeshpaliyal/KeyPass) | v1.4.42 | 5,047 | +148 | 789 | 0 |
+| [Halo](https://github.com/yogeshpaliyal/Halo) | v0.1.13 | 1,466 | +68 | 33 | 0 |
+| [skiff](https://github.com/yogeshpaliyal/skiff) | v1.11.2 | 1,344 | +85 | 80 | 0 |
 | [GapWise](https://github.com/yogeshpaliyal/GapWise) | v0.4.5 | 137 | +23 | 1 | 0 |
 | [SendAhead](https://github.com/yogeshpaliyal/SendAhead) | v0.2.0 | 88 | +24 | 0 | 0 |
 | [Marky](https://github.com/yogeshpaliyal/Marky) | – | 69 | – | 17 | 0 |
@@ -30,7 +30,7 @@ Downloads, stars and traffic for all of my GitHub projects. Updated 2026-12-23 (
 | [Whatsapp-scheduler](https://github.com/yogeshpaliyal/Whatsapp-scheduler) | – | 4 | – | 0 | 0 |
 | [Gapwise](https://github.com/yogeshpaliyal/Gapwise) | – | 2 | – | 0 | 0 |
 | [chain-reaction](https://github.com/yogeshpaliyal/chain-reaction) | v0.0.1-alpha01 | 1 | – | 3 | 0 |
-| [awesome-mobile-system-design](https://github.com/yogeshpaliyal/awesome-mobile-system-design) | – | – | – | 188 | 0 |
+| [awesome-mobile-system-design](https://github.com/yogeshpaliyal/awesome-mobile-system-design) | – | – | – | 189 | 0 |
 | [android-resources](https://github.com/yogeshpaliyal/android-resources) | – | – | – | 72 | 0 |
 | [awesome-android-tooling](https://github.com/yogeshpaliyal/awesome-android-tooling) | – | – | – | 72 | 0 |
 | [Speld](https://github.com/yogeshpaliyal/Speld) | v1.0.3 | – | – | 41 | 0 |
