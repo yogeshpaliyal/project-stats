@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-24T18:57:29.371644</dc:date>
+    <dc:date>2026-12-25T06:28:35.001112</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -42,7 +42,7 @@ z
      <g id="line2d_1">
       <path d="M 114.057969 373.975725 
 L 114.057969 39.118125 
-" clip-path="url(#pc6fb901a21)" style="fill: none; stroke: #383835; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#p88adb7ddcf)" style="fill: none; stroke: #383835; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_2"/>
      <g id="text_1">
@@ -51,46 +51,46 @@ L 114.057969 39.118125
     </g>
     <g id="xtick_2">
      <g id="line2d_3">
-      <path d="M 223.907696 373.975725 
-L 223.907696 39.118125 
-" clip-path="url(#pc6fb901a21)" style="fill: none; stroke: #383835; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 223.85726 373.975725 
+L 223.85726 39.118125 
+" clip-path="url(#p88adb7ddcf)" style="fill: none; stroke: #383835; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_4"/>
      <g id="text_2">
-      <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: middle" x="223.907696" y="384.314319" transform="rotate(-0 223.907696 384.314319)">2,000</text>
+      <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: middle" x="223.85726" y="384.314319" transform="rotate(-0 223.85726 384.314319)">2,000</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_5">
-      <path d="M 333.757424 373.975725 
-L 333.757424 39.118125 
-" clip-path="url(#pc6fb901a21)" style="fill: none; stroke: #383835; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 333.656552 373.975725 
+L 333.656552 39.118125 
+" clip-path="url(#p88adb7ddcf)" style="fill: none; stroke: #383835; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_6"/>
      <g id="text_3">
-      <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: middle" x="333.757424" y="384.314319" transform="rotate(-0 333.757424 384.314319)">4,000</text>
+      <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: middle" x="333.656552" y="384.314319" transform="rotate(-0 333.656552 384.314319)">4,000</text>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_7">
-      <path d="M 443.607152 373.975725 
-L 443.607152 39.118125 
-" clip-path="url(#pc6fb901a21)" style="fill: none; stroke: #383835; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 443.455844 373.975725 
+L 443.455844 39.118125 
+" clip-path="url(#p88adb7ddcf)" style="fill: none; stroke: #383835; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_8"/>
      <g id="text_4">
-      <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: middle" x="443.607152" y="384.314319" transform="rotate(-0 443.607152 384.314319)">6,000</text>
+      <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: middle" x="443.455844" y="384.314319" transform="rotate(-0 443.455844 384.314319)">6,000</text>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_9">
-      <path d="M 553.456879 373.975725 
-L 553.456879 39.118125 
-" clip-path="url(#pc6fb901a21)" style="fill: none; stroke: #383835; stroke-width: 0.8; stroke-linecap: square"/>
+      <path d="M 553.255135 373.975725 
+L 553.255135 39.118125 
+" clip-path="url(#p88adb7ddcf)" style="fill: none; stroke: #383835; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_10"/>
      <g id="text_5">
-      <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: middle" x="553.456879" y="384.314319" transform="rotate(-0 553.456879 384.314319)">8,000</text>
+      <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: middle" x="553.255135" y="384.314319" transform="rotate(-0 553.255135 384.314319)">8,000</text>
      </g>
     </g>
    </g>
@@ -174,131 +174,131 @@ L 592.343683 70.581431
 L 592.343683 54.338925 
 L 114.057969 54.338925 
 z
-" clip-path="url(#pc6fb901a21)" style="fill: #3987e5"/>
+" clip-path="url(#p88adb7ddcf)" style="fill: #3987e5"/>
    </g>
    <g id="patch_4">
     <path d="M 114.057969 96.779021 
-L 391.483456 96.779021 
-L 391.483456 80.536515 
+L 391.575678 96.779021 
+L 391.575678 80.536515 
 L 114.057969 80.536515 
 z
-" clip-path="url(#pc6fb901a21)" style="fill: #3987e5"/>
+" clip-path="url(#p88adb7ddcf)" style="fill: #3987e5"/>
    </g>
    <g id="patch_5">
     <path d="M 114.057969 122.976612 
-L 195.181993 122.976612 
-L 195.181993 106.734106 
+L 195.199645 122.976612 
+L 195.199645 106.734106 
 L 114.057969 106.734106 
 z
-" clip-path="url(#pc6fb901a21)" style="fill: #3987e5"/>
+" clip-path="url(#p88adb7ddcf)" style="fill: #3987e5"/>
    </g>
    <g id="patch_6">
     <path d="M 114.057969 149.174202 
-L 190.019055 149.174202 
-L 190.019055 132.931696 
+L 190.807674 149.174202 
+L 190.807674 132.931696 
 L 114.057969 132.931696 
 z
-" clip-path="url(#pc6fb901a21)" style="fill: #3987e5"/>
+" clip-path="url(#p88adb7ddcf)" style="fill: #3987e5"/>
    </g>
    <g id="patch_7">
     <path d="M 114.057969 175.371792 
-L 121.582675 175.371792 
-L 121.582675 159.129286 
+L 121.57922 175.371792 
+L 121.57922 159.129286 
 L 114.057969 159.129286 
 z
-" clip-path="url(#pc6fb901a21)" style="fill: #3987e5"/>
+" clip-path="url(#p88adb7ddcf)" style="fill: #3987e5"/>
    </g>
    <g id="patch_8">
     <path d="M 114.057969 201.569383 
-L 119.440605 201.569383 
-L 119.440605 185.326877 
+L 119.657733 201.569383 
+L 119.657733 185.326877 
 L 114.057969 185.326877 
 z
-" clip-path="url(#pc6fb901a21)" style="fill: #3987e5"/>
+" clip-path="url(#p88adb7ddcf)" style="fill: #3987e5"/>
    </g>
    <g id="patch_9">
     <path d="M 114.057969 227.766973 
-L 117.847784 227.766973 
-L 117.847784 211.524467 
+L 117.846044 227.766973 
+L 117.846044 211.524467 
 L 114.057969 211.524467 
 z
-" clip-path="url(#pc6fb901a21)" style="fill: #3987e5"/>
+" clip-path="url(#p88adb7ddcf)" style="fill: #3987e5"/>
    </g>
    <g id="patch_10">
     <path d="M 114.057969 253.964564 
-L 117.518235 253.964564 
-L 117.518235 237.722058 
+L 117.516646 253.964564 
+L 117.516646 237.722058 
 L 114.057969 237.722058 
 z
-" clip-path="url(#pc6fb901a21)" style="fill: #3987e5"/>
+" clip-path="url(#p88adb7ddcf)" style="fill: #3987e5"/>
    </g>
    <g id="patch_11">
     <path d="M 114.057969 280.162154 
-L 114.332593 280.162154 
-L 114.332593 263.919648 
+L 114.332467 280.162154 
+L 114.332467 263.919648 
 L 114.057969 263.919648 
 z
-" clip-path="url(#pc6fb901a21)" style="fill: #3987e5"/>
+" clip-path="url(#p88adb7ddcf)" style="fill: #3987e5"/>
    </g>
    <g id="patch_12">
     <path d="M 114.057969 306.359744 
-L 114.277668 306.359744 
-L 114.277668 290.117238 
+L 114.277567 306.359744 
+L 114.277567 290.117238 
 L 114.057969 290.117238 
 z
-" clip-path="url(#pc6fb901a21)" style="fill: #3987e5"/>
+" clip-path="url(#p88adb7ddcf)" style="fill: #3987e5"/>
    </g>
    <g id="patch_13">
     <path d="M 114.057969 332.557335 
-L 114.167818 332.557335 
-L 114.167818 316.314829 
+L 114.167768 332.557335 
+L 114.167768 316.314829 
 L 114.057969 316.314829 
 z
-" clip-path="url(#pc6fb901a21)" style="fill: #3987e5"/>
+" clip-path="url(#p88adb7ddcf)" style="fill: #3987e5"/>
    </g>
    <g id="patch_14">
     <path d="M 114.057969 358.754925 
-L 114.112894 358.754925 
-L 114.112894 342.512419 
+L 114.112868 358.754925 
+L 114.112868 342.512419 
 L 114.057969 342.512419 
 z
-" clip-path="url(#pc6fb901a21)" style="fill: #3987e5"/>
+" clip-path="url(#p88adb7ddcf)" style="fill: #3987e5"/>
    </g>
    <g id="text_18">
-    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="597.343683" y="64.943616" transform="rotate(-0 597.343683 64.943616)">8,708</text>
+    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="597.343683" y="64.943616" transform="rotate(-0 597.343683 64.943616)">8,712</text>
    </g>
    <g id="text_19">
-    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="396.483456" y="91.141206" transform="rotate(-0 396.483456 91.141206)">5,051</text>
+    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="396.575678" y="91.141206" transform="rotate(-0 396.575678 91.141206)">5,055</text>
    </g>
    <g id="text_20">
-    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="200.181993" y="117.338796" transform="rotate(-0 200.181993 117.338796)">1,477</text>
+    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="200.199645" y="117.338796" transform="rotate(-0 200.199645 117.338796)">1,478</text>
    </g>
    <g id="text_21">
-    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="195.019055" y="143.536387" transform="rotate(-0 195.019055 143.536387)">1,383</text>
+    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="195.807674" y="143.536387" transform="rotate(-0 195.807674 143.536387)">1,398</text>
    </g>
    <g id="text_22">
-    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="126.582675" y="169.733977" transform="rotate(-0 126.582675 169.733977)">137</text>
+    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="126.57922" y="169.733977" transform="rotate(-0 126.57922 169.733977)">137</text>
    </g>
    <g id="text_23">
-    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="124.440605" y="195.931567" transform="rotate(-0 124.440605 195.931567)">98</text>
+    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="124.657733" y="195.931567" transform="rotate(-0 124.657733 195.931567)">102</text>
    </g>
    <g id="text_24">
-    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="122.847784" y="222.129158" transform="rotate(-0 122.847784 222.129158)">69</text>
+    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="122.846044" y="222.129158" transform="rotate(-0 122.846044 222.129158)">69</text>
    </g>
    <g id="text_25">
-    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="122.518235" y="248.326748" transform="rotate(-0 122.518235 248.326748)">63</text>
+    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="122.516646" y="248.326748" transform="rotate(-0 122.516646 248.326748)">63</text>
    </g>
    <g id="text_26">
-    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="119.332593" y="274.524338" transform="rotate(-0 119.332593 274.524338)">5</text>
+    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="119.332467" y="274.524338" transform="rotate(-0 119.332467 274.524338)">5</text>
    </g>
    <g id="text_27">
-    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="119.277668" y="300.721929" transform="rotate(-0 119.277668 300.721929)">4</text>
+    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="119.277567" y="300.721929" transform="rotate(-0 119.277567 300.721929)">4</text>
    </g>
    <g id="text_28">
-    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="119.167818" y="326.919519" transform="rotate(-0 119.167818 326.919519)">2</text>
+    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="119.167768" y="326.919519" transform="rotate(-0 119.167768 326.919519)">2</text>
    </g>
    <g id="text_29">
-    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="119.112894" y="353.117109" transform="rotate(-0 119.112894 353.117109)">1</text>
+    <text style="fill: #c3c2b7; font: 9px 'DejaVu Sans'; text-anchor: start" x="119.112868" y="353.117109" transform="rotate(-0 119.112868 353.117109)">1</text>
    </g>
    <g id="text_30">
     <text style="fill: #f0efec; font: 700 12px 'DejaVu Sans'; text-anchor: start" x="114.057969" y="27.118125" transform="rotate(-0 114.057969 27.118125)">Downloads by project</text>
@@ -306,7 +306,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pc6fb901a21">
+  <clipPath id="p88adb7ddcf">
    <rect x="114.057969" y="39.118125" width="502.2" height="334.8576"/>
   </clipPath>
  </defs>

@@ -1,10 +1,10 @@
 # Project stats
 
-Downloads, stars and traffic for all of my GitHub projects. Updated 2026-12-24 (UTC) by the `Collect stats` workflow from GitHub's APIs.
+Downloads, stars and traffic for all of my GitHub projects. Updated 2026-12-25 (UTC) by the `Collect stats` workflow from GitHub's APIs.
 
 | Total downloads | Last 7 days | Stars | Page views, last 14 days |
 | --- | --- | --- | --- |
-| **17k** | +458 | 1,833 | 0 |
+| **17k** | +405 | 1,834 | 0 |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="charts/downloads-over-time-dark.svg"><img alt="Total downloads over time per project" src="charts/downloads-over-time-light.svg" width="100%"></picture>
 
@@ -18,12 +18,12 @@ Downloads, stars and traffic for all of my GitHub projects. Updated 2026-12-24 (
 
 | Project | Latest release | Downloads | Last 7 days | Stars | Views (14 d) |
 | --- | --- | --: | --: | --: | --: |
-| [Deepr](https://github.com/yogeshpaliyal/Deepr) | v1.0.31 | 8,708 | +85 | 313 | 0 |
-| [KeyPass](https://github.com/yogeshpaliyal/KeyPass) | v1.4.42 | 5,051 | +140 | 789 | 0 |
-| [Halo](https://github.com/yogeshpaliyal/Halo) | v0.1.13 | 1,477 | +62 | 34 | 0 |
-| [skiff](https://github.com/yogeshpaliyal/skiff) | v1.11.2 | 1,383 | +118 | 80 | 0 |
-| [GapWise](https://github.com/yogeshpaliyal/GapWise) | v0.4.5 | 137 | +20 | 1 | 0 |
-| [SendAhead](https://github.com/yogeshpaliyal/SendAhead) | v0.2.0 | 98 | +33 | 0 | 0 |
+| [Deepr](https://github.com/yogeshpaliyal/Deepr) | v1.0.31 | 8,712 | +82 | 313 | 0 |
+| [KeyPass](https://github.com/yogeshpaliyal/KeyPass) | v1.4.42 | 5,055 | +102 | 789 | 0 |
+| [Halo](https://github.com/yogeshpaliyal/Halo) | v0.1.13 | 1,478 | +55 | 34 | 0 |
+| [skiff](https://github.com/yogeshpaliyal/skiff) | v1.11.2 | 1,398 | +130 | 81 | 0 |
+| [GapWise](https://github.com/yogeshpaliyal/GapWise) | v0.4.5 | 137 | +9 | 1 | 0 |
+| [SendAhead](https://github.com/yogeshpaliyal/SendAhead) | v0.2.0 | 102 | +27 | 0 | 0 |
 | [Marky](https://github.com/yogeshpaliyal/Marky) | – | 69 | – | 17 | 0 |
 | [Hisab](https://github.com/yogeshpaliyal/Hisab) | v0.2.1 | 63 | – | 1 | 0 |
 | [dwr-sync](https://github.com/yogeshpaliyal/dwr-sync) | – | 5 | – | 1 | 0 |
